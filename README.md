@@ -8,8 +8,6 @@ Je crée surtout des outils web en TypeScript, et quelques petits programmes en 
 🇬🇧 &nbsp;**Passionate about programming and open source.**<br>
 I mostly build web tools in TypeScript, plus a few small programs in Python and C#.
 
-[![ozenrol.me](https://img.shields.io/badge/🌐_ozenrol.me-24292F?style=for-the-badge)](https://ozenrol.me)
-
 </div>
 
 ## 🚀 Projets · Projects
